@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How to Play Baper Rasta (বাপের রাস্তা): the Dhaka Auto-Rickshaw Game</title>
+<meta name="description" content="Baper Rasta (বাপের রাস্তা) is a free satirical driving game set in Dhaka: drive a battery auto-rickshaw, crash into traffic, dodge the buses and escape the crowd. How to play, controls, tips, what's new and answers, from the official site, BaperRasta.com.">
+<meta name="author" content="Omar Faruqe Riyad">
+<link rel="canonical" href="en.html">
+<link rel="alternate" hreflang="bn" href="guide.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="alternate" hreflang="x-default" href="guide.html">
+<link rel="icon" type="image/png" sizes="48x48" href="icons/favicon.ecd6bb7b2b.png">
+<meta property="og:type" content="article"><meta property="og:site_name" content="বাপের রাস্তা"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="How to play Baper Rasta, the Dhaka auto-rickshaw game"><meta property="og:url" content="https://baperrasta.com/en">
+<meta property="og:image" content="https://baperrasta.com/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://baperrasta.com/og.jpg">
+<style>
+@font-face { font-family: 'Anek Bangla'; font-style: normal; font-weight: 400 800; font-display: swap; src: url(fonts/anek-bangla-400-800-bengali.418c763509.woff2) format('woff2'); unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1, U+11DF0-11DF1; }
+@font-face { font-family: 'Anek Bangla'; font-style: normal; font-weight: 400 800; font-display: swap; src: url(fonts/anek-bangla-400-800-latin.9d14431a27.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Baloo Da 2'; font-style: normal; font-weight: 600 800; font-display: swap; src: url(fonts/baloo-da-2-600-800-bengali.323d936108.woff2) format('woff2'); unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1, U+11DF0-11DF1; }
+@font-face { font-family: 'Baloo Da 2'; font-style: normal; font-weight: 600 800; font-display: swap; src: url(fonts/baloo-da-2-600-800-latin.074ed9c674.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Galada'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/galada-400-bengali.22eba75917.woff2) format('woff2'); unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1, U+11DF0-11DF1; }
+@font-face { font-family: 'Galada'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/galada-400-latin.59a0eef638.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Hind Siliguri'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/hind-siliguri-700-bengali.b6033f70da.woff2) format('woff2'); unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1, U+11DF0-11DF1; }
+@font-face { font-family: 'Hind Siliguri'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/hind-siliguri-700-latin.e8f0fc0cab.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Share Tech Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/share-tech-mono-400-latin.41e6b9f297.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Tiro Bangla'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/tiro-bangla-400-bengali.7132520bbc.woff2) format('woff2'); unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1, U+11DF0-11DF1; }
+@font-face { font-family: 'Tiro Bangla'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/tiro-bangla-400-latin.bb748ffc6a.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+</style>
+<script>
+(function () {
+  var h = location.hostname;
+  if (!/^https?:$/.test(location.protocol) || !h || /^(localhost|127\.|0\.0\.0\.0|\[::1\]|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)/.test(h) || /claude(usercontent)?\.(ai|com)$/.test(h)) return;
+  if (navigator.doNotTrack === '1' || window.doNotTrack === '1' || navigator.globalPrivacyControl) return;
+  var layer = (window.dataLayer = window.dataLayer || []);
+  window.gtag = function () { layer.push(arguments); };
+  gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+  gtag('js', new Date());
+  gtag('config', 'G-RP2HBLV48J', { allow_google_signals: false, allow_ad_personalization_signals: false });
+  var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=G-RP2HBLV48J'; document.head.appendChild(s);
+})();
+</script>
+<style>
+/* the game's guide in English (tools/site.mjs copies it to site/en.html, served at /en), the twin of guide.html, which
+   is all Bangla: the two are named as each other's translation for search engines (31 October 2026: 99% of the
+   players' browsers are set to English). The same newsprint look and styles. Keep it true to the game and to the
+   Bangla guide: when a rule, a key or a price changes in the game, change it in both. */
+:root { --paper: #f1e9d6; --ink: #1d1814; --muted: #5d5246; --rule: #cfc3ab; --red: #b3121b; --hood: #ffcb1f; color-scheme: light; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.65 "Anek Bangla", "Noto Sans Bengali", system-ui, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: calc(env(safe-area-inset-top, 0px) + 28px) max(16px, env(safe-area-inset-right, 0px)) calc(env(safe-area-inset-bottom, 0px) + 48px) max(16px, env(safe-area-inset-left, 0px)); }
+.mast { margin: 0; font-family: "Tiro Bangla", "Noto Serif Bengali", Georgia, serif; font-weight: 400; font-size: clamp(32px, 9vw, 46px); line-height: 1.3; text-align: center; border-bottom: 4px double var(--ink); padding-bottom: 6px; }
+.kicker { margin: 18px 0 0; display: flex; align-items: center; gap: 7px; font-weight: 800; font-size: 15px; color: var(--red); }
+.kicker::before { content: ''; width: 10px; height: 10px; background: var(--red); }
+h1 { margin: 4px 0 2px; font-size: clamp(27px, 7vw, 34px); line-height: 1.25; }
+.sub { margin: 0 0 14px; color: var(--muted); font-size: 15px; }
+h2 { margin: 30px 0 6px; font-size: 21px; line-height: 1.35; }
+h3 { margin: 18px 0 4px; font-size: 17.5px; line-height: 1.4; }
+h4 { margin: 14px 0 2px; font-size: 16.5px; line-height: 1.4; }
+p { margin: 0 0 10px; }
+ul { margin: 0 0 10px; padding-left: 22px; }
+li { margin: 0 0 7px; }
+.lead { font-size: 18px; }
+.play { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 16px 0 18px; }
+.cta { display: inline-block; padding: 9px 22px 7px; border: 2.5px solid var(--ink); border-radius: 12px; background: var(--hood); box-shadow: 0 4px 0 var(--ink);
+  color: var(--ink); font-size: 21px; font-weight: 800; text-decoration: none; }
+.cta:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--ink); }
+.play span { color: var(--muted); font-size: 15px; }
+figure { margin: 0 0 6px; }
+figure img { display: block; width: 100%; height: auto; border: 1px solid rgba(0, 0, 0, .35); background: #2a2622; }
+figcaption { margin-top: 4px; color: var(--muted); font-size: 13.5px; }
+h2 + .note { margin-top: -2px; } /* the date under নতুন কী এল */
+ul + figure, p + figure { margin-top: 14px; } /* a game picture after a list or a paragraph */
+table { width: 100%; border-collapse: collapse; margin: 4px 0 10px; font-size: 16px; }
+td { padding: 6px 8px 5px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+td:first-child { width: 1%; padding-right: 14px; white-space: nowrap; } /* the keys as wide as they need, never broken */
+kbd { display: inline-block; min-width: 1.4em; padding: 0 5px; border: 1.5px solid var(--ink); border-bottom-width: 3px; border-radius: 5px; background: #fff8e1;
+  font: 700 14px/1.5 "Share Tech Mono", ui-monospace, monospace; text-align: center; }
+.note { color: var(--muted); font-size: 15px; }
+.follow { padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.news li { margin-bottom: 10px; }
+.news span { display: block; color: var(--muted); font-size: 14.5px; } /* the outlet and the day, under the headline (tools/site.mjs, NEWS) */
+a { color: var(--red); }
+a:focus-visible { outline: 3px solid #2ee6ff; outline-offset: 2px; }
+.back { margin-top: 28px; padding-top: 14px; border-top: 1px solid var(--rule); }
+.dated { color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="mast" lang="bn">দৈনিক যানজট</p>
+  <p class="kicker">Guide</p>
+  <h1>How to play Baper Rasta</h1>
+  <p class="sub">The official guide to <span lang="bn">বাপের রাস্তা</span> · <a href="guide.html" hreflang="bn" lang="bn">বাংলায় পড়ুন</a></p>
+  <p class="lead">Baper Rasta (<span lang="bn">বাপের রাস্তা</span>) is a free satirical driving game set on the streets of Dhaka. You drive a battery auto-rickshaw, crash into cars, bikes and shops to raise the "National Loss", keep away from buses and trucks, and get away before the crowd catches you. It runs in the browser on phones and computers, with no download and no account. The name comes from a line every Dhaka driver has heard: "<span lang="bn">রাস্তা কি তোর বাপের?</span>", "Is this road your father's?", or in plain English, "Do you own the road?"</p>
+  <p class="play"><a class="cta" href="index.html?lang=en">Play Baper Rasta</a><span>The real game is only at BaperRasta.com</span></p>
+  <figure>
+    <img src="og.jpg" width="1200" height="630" alt="The Baper Rasta menu, with a Dhaka street and a battery auto-rickshaw behind it" decoding="async">
+    <figcaption>The game's menu: "Is the road your father's?"</figcaption>
+  </figure>
+
+  <h2>What's new</h2>
+  <p class="note">Updated 15 November 2026</p>
+  <ul>
+    <li><b>A new race: <span lang="bn">জ্যামে না, ফিউচারে পার্ক</span>.</b> <span lang="bn">🏁 রেস</span> on the menu: the street is jammed, so the auto cuts through a mall. Smash the stalls for a bigger bill, but the public runs after you; three holding on and the market is closed, so swerve to shake them off. Get out before the far gate's shutter comes down. Each race pays ৳20 for the day's first win.</li>
+    <li><b>Log in to save your game.</b> In a browser, tap 👤 at the top of the home screen and log in with Google: your pocket, garage, record and board name are saved, and come back on a new phone. The game plays the same without logging in.</li>
+    <li><b>A tidier home screen.</b> The title on top, <span lang="bn">রাস্তায় নামেন</span> at the bottom under your thumb, and the start place, the races, the garage and the day's tasks as four equal tiles. ⚙ opens sound, vibration, camera and the button editor in one place, and the pause card has the same list. How to play is one tap away, just above the play button.</li>
+    <li><b>Picking a start is easier.</b> The map now comes with a list of the places and what is at each. On a phone, ⏸ sits beside the battery while you drive; to turn the sound off, tap ⏸ and use the sound switch on the pause card.</li>
+    <li><b>Races: Tesla vs plane.</b> <span lang="bn">🏁 রেস</span> on the menu: race a small plane from a taxiway at Shahjalal onto the runway. Side by side on the straight, the plane slow in the turn and fast on the runway. Catch the hook on a runway light for a super boost. The day's first win puts ৳20 in your pocket.</li>
+    <li><b>New button layout.</b> On a phone the big corner button is now ⚡ Boost, with Drive above it. In the pause card's button editor you can move each button on its own, or a whole group at once.</li>
+    <li><b>Vibration off.</b> A switch on the pause card turns off the little buzz on each button press and the controller's rumble.</li>
+    <li><b>From the driver's seat.</b> A third camera, <span lang="bn">চালকের চোখে</span>: you sit in the seat with your own hands on the handlebar. <kbd>C</kbd> on a computer, the pause card on a phone. You can't see behind you, so a bus or the crowd on your tail shows as a red warning. Drag the mouse or push the controller's right stick to turn your head.</li>
+    <li><b>Controllers.</b> The game now plays with a game controller, on a computer and over Bluetooth on a phone. The stick steers as gently or as hard as you push it, and the controller shakes when you crash. The buttons are under Controls below.</li>
+    <li><b>Today's tasks.</b> Three small tasks a day, the same for everyone: an easy one, a medium one and a hard one, such as picking up three passengers, breaking five side mirrors or lasting four minutes in one run. Finish one and ৳10, ৳20 or ৳50 goes into your pocket at once. Tap <span lang="bn">আজকের কাজ</span> on the menu to see them; its three dots show how many are done. New ones come at midnight (Dhaka time), and missing a day costs you nothing.</li>
+    <li><b>The garage.</b> Spend the fares in your pocket on your own auto: a slogan or your own name on the back board, a peacock or a Sundarbans tiger on the hood, new LED colours, a useless "Press" sticker. The garage button on the menu opens a showroom where you can turn the auto round and try anything on before you buy it. What you buy shows in every paper you share. It is looks only and never helps a run.</li>
+    <li><b>A longer Most Wanted.</b> The poster now holds 50 drivers, this week's and this month's. The all-time list made way for a monthly one, so everyone starts from zero on the 1st. It opens on the top 20, and <span lang="bn">আরও দেখুন</span> shows the rest. Land a place on the list and the paper asks your name right there.</li>
+    <li><b>Two camera views.</b> Pick near or further back: <kbd>C</kbd> on a computer, the pause card on a phone. Further back you see buses sooner, but the road feels slower. With a mouse, hold and drag on the street to look around.</li>
+    <li><b>The wrong-way rider.</b> Now and then a motorbike or another auto comes head-on down your own lane, the driver greeting you as if nothing were wrong: "এই বস, ভালো তো?" (hey boss, all good?). Hit him and it is an ordinary crash.</li>
+    <li><b>Passengers.</b> When someone at the roadside waves both hands, slow down beside them and they climb in. The hood folds back so you can see them. The arrow under the map shows where they are going: stop on the green bay and the fare goes into your pocket. The auntie with her shopping, the man late for the office, the half-fare student, the road-safety committee man, the bribe-taking officer and the man home from abroad each pay in their own way.</li>
+    <li><b>Speed breakers.</b> Painted humps across the road, now and then. Take one fast and the auto hops, and the driver lets out an "o mago". Crawl over it and it only rocks. Traffic slows down for them.</li>
+    <li><b>The VIP's convoy.</b> The VIP's black car now rides inside a box of four police motorcycles, lights flashing, and everything in front pulls over for it. Catch up and the VIP leans out of the window to ask the poor how they are doing.</li>
+    <li><b>Watching the digger.</b> A digger works in the kerb lane while a row of men watches, hands behind their backs, offering advice. Knock one over and he goes straight back to watching.</li>
+    <li><b>Men at the wall.</b> Under the sign that says not to. Hit one and they don't come after you. They just run.</li>
+    <li><b>New voices.</b> A wrecked car hit a second time complains, and the VIP's car has something to say as well.</li>
+    <li><b>Fishing in the potholes.</b> Some potholes have filled with water, and a man sits at the edge with a rod, a bucket and a sign. Knock him down and he loses his rod and comes after you.</li>
+    <li><b>Mud.</b> Here and there, a hundred metres of broken road and mud slows the auto to just over half its speed. The roads round Jatrabari and Tongi almost always have it. In some potholes the neighbours have planted a banana tree.</li>
+    <li><b>Hawker zones.</b> In the market streets, hawkers take the footpath and the edge of the road, the traffic squeezes past, and the hawkers call out their wares.</li>
+    <li><b>Fly over a blockade.</b> The protesters' handcart is now a ramp: drive up it and the auto takes off like a rocket, for ৳3,000.</li>
+    <li><b>New places.</b> Novotheatre, Karwan Bazar, Bashundhara City, Ananda cinema hall and the long queue outside the passport office.</li>
+  </ul>
+  <figure>
+    <img src="shots/fisher.44cab3f7fe.jpg" width="1200" height="675" alt="Under the metro line in Dhaka, a man fishes in a water-filled pothole with a rod, a bucket and a sign beside him, as a battery auto-rickshaw comes up behind" loading="lazy" decoding="async">
+    <figcaption>Fishing in a pothole. Pass carefully, or he'll lose his rod and chase you.</figcaption>
+  </figure>
+
+  <h2>How to play</h2>
+  <ul>
+    <li><b>Crash into things.</b> Cars, bikes, CNGs, rickshaws, shops: whatever you break adds its price to the National Loss. Crashes in quick succession build a combo, and the combo multiplies the loss. Hitting the same vehicle again pays nothing.</li>
+    <li><b>One touch of a bus or truck ends the run.</b> They don't see you and they don't brake. A red ring on the road under them means keep away.</li>
+    <li><b>The crowd will chase you.</b> After a crash, people run after the auto and grab on. Three of them holding on, or stopping while anyone holds on, means a public beating. Boost or steer hard to shake them off.</li>
+    <li><b>Battery low?</b> Stop on the yellow pad by an electric pole, wired straight from the mains. While you charge, the neighbourhood around you loses power. The arrow under the map points to the nearest pad and says how far it is.</li>
+    <li><b>Sunday Monday Close.</b> During a chase, the arrow under the map points to the pink bay instead. Roll in slowly, <i lang="bn">মামা</i> (the traffic cop) takes his tea money, the case is closed and the chase is over. The tea money comes out of your own National Loss: 20% of it the first time in a run, 10 points more each time after, up to 60%, and never less than ৳500. If your loss is too small to cover it, <i lang="bn">মামা</i> sends you off: "That won't even buy a cup of tea."</li>
+    <li><b>Passengers and your pocket.</b> Fares never add to the National Loss. They go into your own pocket, shown on the menu and spent in the garage. The auntie pays ৳25, less ৳5 for every crash. The man late for the office pays ৳40, but gives you the least time. The student always pays ৳10. The committee man pays ৳80, but only if you don't crash once. The bribe-taking officer pays the most, as speed money: the sooner you arrive the more, from ৳20 to ৳80. But his sack of money weighs the auto down, and a crash sends the notes flying. The man home from abroad goes the furthest and pays ৳50. The seconds count down under the map: run out and your passenger gets off midway, with no fare.</li>
+  </ul>
+
+  <h2>Controls</h2>
+  <h3>On a computer</h3>
+  <table>
+    <tr><td><kbd>W</kbd> or <kbd>↑</kbd></td><td>Drive</td></tr>
+    <tr><td><kbd>S</kbd> or <kbd>↓</kbd></td><td>Brake</td></tr>
+    <tr><td><kbd>A</kbd> <kbd>D</kbd> or <kbd>←</kbd> <kbd>→</kbd></td><td>Steer</td></tr>
+    <tr><td><kbd>Space</kbd> or <kbd>Shift</kbd></td><td>Boost: faster, uses more charge, drives even without ↑</td></tr>
+    <tr><td><kbd>H</kbd></td><td>Horn: rickshaws, autos, bikes and CNGs ahead edge aside</td></tr>
+    <tr><td><kbd>B</kbd></td><td>Sound bomb: small vehicles ahead get out of the way</td></tr>
+    <tr><td><kbd>M</kbd></td><td>Sound on or off</td></tr>
+    <tr><td><kbd>P</kbd> or <kbd>Esc</kbd></td><td>Pause while driving</td></tr>
+    <tr><td><kbd>C</kbd></td><td>Camera: near (<span lang="bn">মাঝে</span>), further back (<span lang="bn">দূরে</span>), which shows more of the traffic and the footpaths, or from the driver's seat (<span lang="bn">চালকের চোখে</span>)</td></tr>
+    <tr><td>Hold the mouse on the street and drag</td><td>Look around the auto. Let go and the camera swings back behind it</td></tr>
+    <tr><td><kbd>Enter</kbd> or <kbd>Space</kbd></td><td>Start from the menu</td></tr>
+    <tr><td><kbd>Enter</kbd> or <kbd>R</kbd></td><td>Play again from the newspaper</td></tr>
+    <tr><td><kbd>Esc</kbd></td><td>From the newspaper back to the menu</td></tr>
+  </table>
+  <p class="note">Some keyboards can't register ↑, ← and Space together. If boosting stops your turn, use the right Shift instead of Space, or let go of ↑ and hold only Space: the boost drives the auto by itself.</p>
+  <h3>With a controller</h3>
+  <p>Plug in any game controller (or pair it over Bluetooth on a phone) and press a button. The menu's <span lang="bn">কীভাবে খেলবেন</span> then shows its buttons.</p>
+  <table>
+    <tr><td><kbd>RT</kbd> or <kbd>R2</kbd></td><td>Boost. The auto drives by itself, using more charge</td></tr>
+    <tr><td><kbd>RB</kbd> or <kbd>R1</kbd></td><td>Drive, on less charge</td></tr>
+    <tr><td><kbd>LT</kbd> or <kbd>L2</kbd></td><td>Brake</td></tr>
+    <tr><td>Left stick or d-pad</td><td>Steer. The further you push the stick, the harder it turns</td></tr>
+    <tr><td><kbd>Y</kbd> or <kbd>△</kbd></td><td>Horn</td></tr>
+    <tr><td><kbd>X</kbd> or <kbd>□</kbd></td><td>Sound bomb</td></tr>
+    <tr><td>Right stick</td><td>Look around the auto; push it down to look behind</td></tr>
+    <tr><td><kbd>Back</kbd></td><td>Camera: near, further back or the driver's seat</td></tr>
+    <tr><td><kbd>Start</kbd></td><td>Pause; start from the menu or the newspaper</td></tr>
+    <tr><td>D-pad, <kbd>A</kbd>, <kbd>B</kbd> on the menus</td><td>Pick a button, press it, go back</td></tr>
+  </table>
+  <p class="note">Browsers don't turn the sound on from a controller press. If you hear nothing, click the mouse or touch the screen once.</p>
+  <h3>On a phone</h3>
+  <p>The <span lang="bn">⏸</span> button at the top pauses the run. The pause card also has the camera (<span lang="bn">মাঝে</span>, <span lang="bn">দূরে</span> or <span lang="bn">চালকের চোখে</span>), and <span lang="bn">বাটন সাজান</span>, where you can move and resize the buttons or swap their sides.</p>
+  <p>Your left thumb has two arrows for steering, with the horn and the sound bomb above them. Your right thumb has the big Boost button in the corner, which drives on its own. Held upright, Drive (slower, easier on the battery) sits above Boost and Brake beside it; held on its side, Drive sits above Brake, both beside Boost. In the pause card's button editor you can move each button on its own. You can slide from one button to the next without lifting your thumb. It plays upright or on its side.</p>
+
+  <h2>Tips</h2>
+  <ul>
+    <li>On the wrong side of the road every crash is worth half as much again. The buses and trucks come at you head on, though.</li>
+    <li>Brushing past a bus or truck at speed is a near miss, even when it is standing still, and it pays.</li>
+    <li>A harder crash is worth more than a gentle one. Scrape past a car and its side mirror breaks, for ৳500 each.</li>
+    <li>When a VIP car shows up with a red marker over it, hit it: about ৳10,000 in one go. A police car is worth about ৳8,000, but hit one and its siren goes off and the two cops inside come after you, fast.</li>
+    <li>Find a yellow pad before the battery runs out. On an empty battery the auto crawls at under half its speed, and the crowd catches up easily.</li>
+    <li>Potholes only jolt you. A branch with a red rag stuck in the road marks an open manhole, though: neither it nor the trench below can end a run in its first 20 seconds, and the first one you drop into only jolts you as a warning. After that, drop the front wheel in and the run is over. Roadworks shut the kerb side of the road behind orange barriers and red flags, with a trench behind them. The side by the median stays open; go through the barriers on full boost and the trench snaps your wheel.</li>
+    <li>A blockade closes your side of the road. Go round through a gap in the median, or drive up the protesters' handcart and fly over them. You don't need to boost; normal speed is enough, unless the battery is empty. The flight pays ৳3,000, and tearing their banner ৳1,500.</li>
+    <li>Stalls in a hawker zone pay, but they lift the combo only to ×3 and each counts as half a crash. Smash too many and the hawkers lose their temper and come running from ahead too. In the end they wind a saree round your wheel, the auto crawls, and the crowd catches you.</li>
+    <li>The pink women's bus (<span lang="bn">মহিলা বাস</span>) sees you and brakes for you. Touch it and the run still ends.</li>
+  </ul>
+  <figure>
+    <img src="shots/hawkers.ecae88c010.jpg" width="1200" height="675" alt="A hawker zone at Gulistan in Dhaka: stalls under blue umbrellas line both sides of the road as a rickshaw-art battery auto drives down the middle" loading="lazy" decoding="async">
+    <figcaption>The hawker zone at Gulistan, its footpath and the edge of the road full of stalls.</figcaption>
+  </figure>
+
+  <h2>Where you drive</h2>
+  <p>The streets are laid over the real map of Dhaka. The junctions on the metro road are the MRT Line 6 stations, from Motijheel up to Uttara, with real areas on either side: Old Dhaka, Dhanmondi, Tejgaon, Gulshan, Banani. A run starts at Shahbag, Gulistan, Mirpur 10, Uttara or Jatrabari; at Uttara, planes come in to land low over the road. Each junction's name shows as you come up to it.</p>
+  <p>On the way you pass the Central Shaheed Minar, Aparajeyo Bangla, Curzon Hall, the National Parliament House, Baitul Mukarram, Kamalapur station, the Mirpur stadium, Hatirjheel, the Independence Monument in Suhrawardy Udyan, the National Museum, Shapla Chattar, Karwan Bazar, Bashundhara City, Ananda cinema hall, Novotheatre, the Mohakhali bus terminal and the queue at the passport office. There are flower shops at Shahbag, Ekushey painted on the metro pillars near Dhaka University, and cricket near the stadium. The time of day changes from run to run: morning, afternoon, dusk or night.</p>
+
+  <h2>The newspaper and the Most Wanted board</h2>
+  <p>When a run ends, it makes the front page of the Daily Traffic Jam (<span lang="bn">দৈনিক যানজট</span>): a headline, a photo from the scene, and "this money could have bought", your loss priced in the country's own famous spending, such as millimetres of the Padma bridge. Share the page as a picture or a short video. A shared link carries your loss and where you started, so a friend who opens it starts at the same place, with a dare to beat it.</p>
+  <figure>
+    <img src="shots/paper.9a1378b338.jpg" width="1200" height="675" alt="The front page of the Daily Traffic Jam after a run: the headline Bus versus Auto, a photo from the scene, a National Loss of ৳23,87,500 and what that money could have bought" loading="lazy" decoding="async">
+    <figcaption>The Daily Traffic Jam's front page at the end of a run.</figcaption>
+  </figure>
+  <p>The Most Wanted poster (<span lang="bn">মোস্ট ওয়ান্টেড</span>) lists the biggest National Loss of the week and of the month. You can put your name on it, and it shows the top 50 of each. A new week starts at midnight between Friday and Saturday, Dhaka time, and a new month on the 1st.</p>
+
+  <h2>Questions</h2>
+  <h3>Is Baper Rasta free?</h3>
+  <p>Yes, all of it. No download and no account: open BaperRasta.com in a browser and play. If you like, log in with Google to save your pocket and garage.</p>
+  <h3>Does it work on a phone?</h3>
+  <p>Yes, in the browser on Android phones and iPhones, and on computers. On a cheaper phone the game lowers its own graphics so it keeps running smoothly.</p>
+  <h3>Can I install it?</h3>
+  <p>Yes. In Chrome and Edge, a download button appears beside the play button on the menu; on an iPhone it shows you the steps. It doesn't appear inside Facebook's or Messenger's own browser, so open the link in Chrome first. Opened from its home-screen icon, it plays full screen, even offline.</p>
+  <h3>Is there a Baper Rasta APK?</h3>
+  <p>No, there is no APK. Play in the browser, or install it from the menu's download button. A Google Play app is coming soon. Don't install a "Baper Rasta" APK from any other site: I didn't make them, and they can put your phone at risk.</p>
+  <h3>Where is Baper Rasta 2.0?</h3>
+  <p>There is no Baper Rasta 2.0. The real game updates itself at BaperRasta.com, and everything new comes here first. Anything running under the name "2.0" on another site is an old copy: it won't get anything new, and your name won't go on the Most Wanted poster from there.</p>
+  <h3>Which site is the official one?</h3>
+  <p>BaperRasta.com is the only official home of Baper Rasta. If the game runs on any other site under this name, I don't run it. Your name only goes on the Most Wanted poster when you play here.</p>
+  <h3>Who made it?</h3>
+  <p><a href="about.html">Omar Faruqe Riyad</a>, a software engineer in Dhaka.</p>
+  <h3>Does the game want me to do any of this for real?</h3>
+  <p>No. It is satire about the chaos on our roads. Don't do any of it on a real road. See the <a href="disclaimer.html" lang="bn" hreflang="bn">disclaimer</a> (in Bangla).</p>
+
+  <h2>In the news</h2>
+  <ul class="news">
+    <li><a href="https://www.youtube.com/shorts/M21IL3hq12E" rel="noopener" lang="bn">'বাপের রাস্তা' ভিডিও গেম : ঢাকার 'টেসলা' যেখানে 'রাস্তার রাজা'</a><span>BBC News Bangla, 12 November 2026 (video, in Bangla)</span></li>
+    <li><a href="https://www.prothomalo.com/bangladesh/1yd1v4j56e" rel="noopener" lang="bn">সড়কে অটোরিকশার বিশৃঙ্খলা নিয়ে বিরক্তি, শেষে বানালেন ‘বাপের রাস্তা’</a><span>Prothom Alo, 25 October 2026 (in Bangla)</span></li>
+    <li><a href="https://www.tbsnews.net/splash/grand-theft-autorickshaw-1585941" rel="noopener">Grand Theft Auto…rickshaw</a><span>The Business Standard, 28 October 2026</span></li>
+    <li><a href="https://banglastream.net/feature/highlights/bs22fqr2vw51" rel="noopener" lang="bn">ভাঙচুর করলেই ‘জাতীয় ক্ষতি’, ‘বাপের রাস্তা’য় মেতেছে তরুণরা</a><span>Bangla Stream, 25 October 2026 (in Bangla)</span></li>
+    <li><a href="https://ekhon.tv/article/6ae02c5230ea48e7f49dc4e0" rel="noopener" lang="bn">ঢাকার সড়কে বাংলার টেসলার উৎপাত নিয়ে ভাইরাল গেম ‘বাপের রাস্তা’, যেভাবে খেলবেন</a><span>Ekhon TV, 27 October 2026 (in Bangla)</span></li>
+    <li><a href="https://www.youtube.com/watch?v=VAyUobHfhyU" rel="noopener" lang="bn">কী আছে ‘বাপের রাস্তা’ গেমে?</a><span>News24, 29 October 2026 (video, in Bangla)</span></li>
+    <li><a href="https://www.youtube.com/watch?v=tYho9pHvWDk" rel="noopener" lang="bn">ফান করে বানানো ১ম গেমেই বাজিমাত, যেভাবে রাতারাতি ভাইরাল হলো ‘বাপের রাস্তা’</a><span>Manab Zamin, 29 October 2026 (video, in Bangla)</span></li>
+    <li><a href="https://www.youtube.com/watch?v=z688h2uoe14" rel="noopener" lang="bn">‘বাপের রাস্তা’: ঢাকার সড়ক বিশৃঙ্খলা এবার গেমের পর্দায়</a><span>Ekhon TV, 1 November 2026 (video, in Bangla)</span></li>
+    <li><a href="https://www.banglatribune.com/others/capital-city/979063/" rel="noopener" lang="bn">‘বাপের রাস্তা’: ঢাকার সড়ক বিশৃঙ্খলার এক ডিজিটাল প্রতিচ্ছবি</a><span>Bangla Tribune, 6 November 2026 (in Bangla)</span></li>
+  </ul>
+
+  <h2>Follow the game</h2>
+  <ul class="follow">
+    <li><a href="https://www.facebook.com/baperrastagame" rel="noopener">Facebook page</a></li>
+    <li><a href="https://www.facebook.com/groups/baperrasta" rel="noopener">Group: <span lang="bn">বাপের রাস্তা চালক সমিতি</span></a></li>
+    <li><a href="https://www.instagram.com/baperrasta/" rel="noopener">Instagram</a></li>
+  </ul>
+
+  <p class="back"><a href="index.html?lang=en">Back to the game</a> · <a href="guide.html" hreflang="bn" lang="bn">বাংলা গাইড</a></p>
+  <p class="dated">© 2026 Omar Faruqe Riyad</p>
+</main>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5c8ffd98ab636c6',t:'MTc5NTAyNjEzNA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5c8ffd98ab636c6',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
